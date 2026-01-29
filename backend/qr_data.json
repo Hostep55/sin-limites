@@ -1,0 +1,52 @@
+[
+  {
+    "tableNumber": 1,
+    "qrContent": "SL|venue_9ad78e85aedceabe|1|c38ef62706178c1ee7e5ea8db99ba9594713c34baaee905ece2e1b07dda50a3f",
+    "deepLink": "sinlimites://table/1?v=venue_9ad78e85aedceabe&k=c38ef62706178c1ee7e5ea8db99ba9594713c34baaee905ece2e1b07dda50a3f"
+  },
+  {
+    "tableNumber": 2,
+    "qrContent": "SL|venue_9ad78e85aedceabe|2|6b26e7bde228abdd2f2b1eeb7bf9bd2ec0ba9901f59cb52576046082210c9c4f",
+    "deepLink": "sinlimites://table/2?v=venue_9ad78e85aedceabe&k=6b26e7bde228abdd2f2b1eeb7bf9bd2ec0ba9901f59cb52576046082210c9c4f"
+  },
+  {
+    "tableNumber": 3,
+    "qrContent": "SL|venue_9ad78e85aedceabe|3|7740b36eac027367c01b7914b39501b347c3d30562e3a65b243374ad0405e6ff",
+    "deepLink": "sinlimites://table/3?v=venue_9ad78e85aedceabe&k=7740b36eac027367c01b7914b39501b347c3d30562e3a65b243374ad0405e6ff"
+  },
+  {
+    "tableNumber": 4,
+    "qrContent": "SL|venue_9ad78e85aedceabe|4|b6277e0b7494d5074bbbc9bf9cbe35214fb1be8ca5d4c81907fedb052c80878c",
+    "deepLink": "sinlimites://table/4?v=venue_9ad78e85aedceabe&k=b6277e0b7494d5074bbbc9bf9cbe35214fb1be8ca5d4c81907fedb052c80878c"
+  },
+  {
+    "tableNumber": 5,
+    "qrContent": "SL|venue_9ad78e85aedceabe|5|5eb5df033c505ae7cf1100df505830ef4373d0224b0def30e9936be31039af83",
+    "deepLink": "sinlimites://table/5?v=venue_9ad78e85aedceabe&k=5eb5df033c505ae7cf1100df505830ef4373d0224b0def30e9936be31039af83"
+  },
+  {
+    "tableNumber": 6,
+    "qrContent": "SL|venue_9ad78e85aedceabe|6|1d4bc8f6e2f1e0a416c2c745acecd7bd5eed92ca93ef805e14d67fe1760cddba",
+    "deepLink": "sinlimites://table/6?v=venue_9ad78e85aedceabe&k=1d4bc8f6e2f1e0a416c2c745acecd7bd5eed92ca93ef805e14d67fe1760cddba"
+  },
+  {
+    "tableNumber": 7,
+    "qrContent": "SL|venue_9ad78e85aedceabe|7|8eb229281c76697ffeefeed62165f1aefb4d18419a85fa7ededd3b329e9ec854",
+    "deepLink": "sinlimites://table/7?v=venue_9ad78e85aedceabe&k=8eb229281c76697ffeefeed62165f1aefb4d18419a85fa7ededd3b329e9ec854"
+  },
+  {
+    "tableNumber": 8,
+    "qrContent": "SL|venue_9ad78e85aedceabe|8|a07ceeb56ee13ebf3d239b8d7128bdcd0e089fd29d9b3f1659609be67859f086",
+    "deepLink": "sinlimites://table/8?v=venue_9ad78e85aedceabe&k=a07ceeb56ee13ebf3d239b8d7128bdcd0e089fd29d9b3f1659609be67859f086"
+  },
+  {
+    "tableNumber": 9,
+    "qrContent": "SL|venue_9ad78e85aedceabe|9|bb6f18681b54b71e73ee69c3079c15250322b8a04376d143495caf840d0ee876",
+    "deepLink": "sinlimites://table/9?v=venue_9ad78e85aedceabe&k=bb6f18681b54b71e73ee69c3079c15250322b8a04376d143495caf840d0ee876"
+  },
+  {
+    "tableNumber": 10,
+    "qrContent": "SL|venue_9ad78e85aedceabe|10|b6efd9297b139ad93ff52104b942ce6f7a67a7e3fd5d9d5c53ebfcb5ac6bbb5d",
+    "deepLink": "sinlimites://table/10?v=venue_9ad78e85aedceabe&k=b6efd9297b139ad93ff52104b942ce6f7a67a7e3fd5d9d5c53ebfcb5ac6bbb5d"
+  }
+]

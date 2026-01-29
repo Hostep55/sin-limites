@@ -1,0 +1,386 @@
+[
+  {
+    "id": "venues_collection",
+    "name": "venues",
+    "type": "base",
+    "system": false,
+    "schema": [
+      {
+        "id": "venue_name",
+        "name": "name",
+        "type": "text",
+        "required": true,
+        "options": {
+          "min": 1,
+          "max": 200
+        }
+      }
+    ],
+    "indexes": [],
+    "listRule": "",
+    "viewRule": "",
+    "createRule": null,
+    "updateRule": null,
+    "deleteRule": null
+  },
+  {
+    "id": "tables_collection",
+    "name": "tables",
+    "type": "base",
+    "system": false,
+    "schema": [
+      {
+        "id": "table_venue",
+        "name": "venueId",
+        "type": "relation",
+        "required": true,
+        "options": {
+          "collectionId": "venues_collection",
+          "cascadeDelete": true,
+          "maxSelect": 1
+        }
+      },
+      {
+        "id": "table_number",
+        "name": "number",
+        "type": "number",
+        "required": true
+      },
+      {
+        "id": "table_active",
+        "name": "isActive",
+        "type": "bool",
+        "required": false,
+        "options": {}
+      },
+      {
+        "id": "table_secret",
+        "name": "tableSecret",
+        "type": "text",
+        "required": true,
+        "unique": true,
+        "options": {
+          "min": 16,
+          "max": 64
+        }
+      },
+      {
+        "id": "table_blocked",
+        "name": "blockedBy",
+        "type": "json",
+        "required": false
+      }
+    ],
+    "indexes": [
+      "CREATE UNIQUE INDEX idx_venue_table ON tables (venueId, number)"
+    ],
+    "listRule": "",
+    "viewRule": "",
+    "createRule": null,
+    "updateRule": null,
+    "deleteRule": null
+  },
+  {
+    "id": "menu_items_collection",
+    "name": "menu_items",
+    "type": "base",
+    "system": false,
+    "schema": [
+      {
+        "id": "menu_venue",
+        "name": "venueId",
+        "type": "relation",
+        "required": true,
+        "options": {
+          "collectionId": "venues_collection",
+          "cascadeDelete": true,
+          "maxSelect": 1
+        }
+      },
+      {
+        "id": "menu_name",
+        "name": "name",
+        "type": "text",
+        "required": true
+      },
+      {
+        "id": "menu_desc",
+        "name": "description",
+        "type": "text",
+        "required": false
+      },
+      {
+        "id": "menu_price",
+        "name": "price",
+        "type": "number",
+        "required": true
+      },
+      {
+        "id": "menu_tags",
+        "name": "tags",
+        "type": "json",
+        "required": false
+      },
+      {
+        "id": "menu_category",
+        "name": "category",
+        "type": "text",
+        "required": true
+      },
+      {
+        "id": "menu_alcoholic",
+        "name": "alcoholic",
+        "type": "bool",
+        "required": false
+      },
+      {
+        "id": "menu_stock",
+        "name": "inStock",
+        "type": "bool",
+        "required": false
+      }
+    ],
+    "indexes": [],
+    "listRule": "",
+    "viewRule": "",
+    "createRule": null,
+    "updateRule": null,
+    "deleteRule": null
+  },
+  {
+    "id": "table_sessions_collection",
+    "name": "table_sessions",
+    "type": "base",
+    "system": false,
+    "schema": [
+      {
+        "id": "session_venue",
+        "name": "venueId",
+        "type": "relation",
+        "required": true,
+        "options": {
+          "collectionId": "venues_collection",
+          "cascadeDelete": true,
+          "maxSelect": 1
+        }
+      },
+      {
+        "id": "session_table",
+        "name": "tableNumber",
+        "type": "number",
+        "required": true
+      },
+      {
+        "id": "session_start",
+        "name": "startedAt",
+        "type": "date",
+        "required": true
+      },
+      {
+        "id": "session_end",
+        "name": "endedAt",
+        "type": "date",
+        "required": false
+      },
+      {
+        "id": "session_prefs",
+        "name": "preferencesTags",
+        "type": "json",
+        "required": false
+      },
+      {
+        "id": "session_token",
+        "name": "sessionToken",
+        "type": "text",
+        "required": true,
+        "unique": true
+      },
+      {
+        "id": "session_active",
+        "name": "isActive",
+        "type": "bool",
+        "required": false
+      }
+    ],
+    "indexes": [],
+    "listRule": "@request.auth.sessionToken = sessionToken",
+    "viewRule": "@request.auth.sessionToken = sessionToken",
+    "createRule": "",
+    "updateRule": "@request.auth.sessionToken = sessionToken",
+    "deleteRule": null
+  },
+  {
+    "id": "contact_attempts_collection",
+    "name": "contact_attempts",
+    "type": "base",
+    "system": false,
+    "schema": [
+      {
+        "id": "contact_venue",
+        "name": "venueId",
+        "type": "relation",
+        "required": true,
+        "options": {
+          "collectionId": "venues_collection",
+          "cascadeDelete": true,
+          "maxSelect": 1
+        }
+      },
+      {
+        "id": "contact_from",
+        "name": "fromTableNumber",
+        "type": "number",
+        "required": true
+      },
+      {
+        "id": "contact_to",
+        "name": "toTableNumber",
+        "type": "number",
+        "required": true
+      },
+      {
+        "id": "contact_items",
+        "name": "items",
+        "type": "json",
+        "required": true
+      },
+      {
+        "id": "contact_second",
+        "name": "isSecond",
+        "type": "bool",
+        "required": false
+      },
+      {
+        "id": "contact_message",
+        "name": "secondMessage",
+        "type": "text",
+        "required": false
+      },
+      {
+        "id": "contact_status",
+        "name": "status",
+        "type": "text",
+        "required": true
+      },
+      {
+        "id": "contact_delivered",
+        "name": "deliveredAt",
+        "type": "date",
+        "required": false
+      }
+    ],
+    "indexes": [],
+    "listRule": "",
+    "viewRule": "",
+    "createRule": "",
+    "updateRule": null,
+    "deleteRule": null
+  },
+  {
+    "id": "chat_rooms_collection",
+    "name": "chat_rooms",
+    "type": "base",
+    "system": false,
+    "schema": [
+      {
+        "id": "room_venue",
+        "name": "venueId",
+        "type": "relation",
+        "required": true,
+        "options": {
+          "collectionId": "venues_collection",
+          "cascadeDelete": true,
+          "maxSelect": 1
+        }
+      },
+      {
+        "id": "room_from",
+        "name": "fromTableNumber",
+        "type": "number",
+        "required": true
+      },
+      {
+        "id": "room_to",
+        "name": "toTableNumber",
+        "type": "number",
+        "required": true
+      },
+      {
+        "id": "room_status",
+        "name": "status",
+        "type": "text",
+        "required": true
+      }
+    ],
+    "indexes": [],
+    "listRule": "",
+    "viewRule": "",
+    "createRule": "",
+    "updateRule": "",
+    "deleteRule": null
+  },
+  {
+    "id": "chat_messages_collection",
+    "name": "chat_messages",
+    "type": "base",
+    "system": false,
+    "schema": [
+      {
+        "id": "msg_room",
+        "name": "roomId",
+        "type": "relation",
+        "required": true,
+        "options": {
+          "collectionId": "chat_rooms_collection",
+          "cascadeDelete": true,
+          "maxSelect": 1
+        }
+      },
+      {
+        "id": "msg_sender",
+        "name": "senderTableNumber",
+        "type": "number",
+        "required": true
+      },
+      {
+        "id": "msg_text",
+        "name": "text",
+        "type": "text",
+        "required": true
+      }
+    ],
+    "indexes": [],
+    "listRule": "",
+    "viewRule": "",
+    "createRule": "",
+    "updateRule": null,
+    "deleteRule": null
+  },
+  {
+    "id": "staff_pins_collection",
+    "name": "staff_pins",
+    "type": "base",
+    "system": false,
+    "schema": [
+      {
+        "id": "pin_hash",
+        "name": "pinHash",
+        "type": "text",
+        "required": true,
+        "unique": true
+      },
+      {
+        "id": "pin_enabled",
+        "name": "enabled",
+        "type": "bool",
+        "required": false
+      }
+    ],
+    "indexes": [],
+    "listRule": null,
+    "viewRule": null,
+    "createRule": null,
+    "updateRule": null,
+    "deleteRule": null
+  }
+]

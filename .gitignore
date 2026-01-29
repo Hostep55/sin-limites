@@ -1,0 +1,50 @@
+# Flutter
+app/build/
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/.packages
+app/pubspec.lock
+app/.idea/
+app/.vscode/
+app/*.iml
+app/*.jks
+app/*.p8
+app/ios/Pods/
+app/ios/Podfile.lock
+app/macos/Pods/
+app/macos/Podfile.lock
+
+# PocketBase
+backend/pb_data/
+backend/pb_migrations/
+backend/pocketbase
+
+# Python
+backend/__pycache__/
+backend/*.pyc
+backend/venv/
+backend/.env
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+.pnpm-debug.log
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Misc
+.env
+.env.local
+*.log
